@@ -2,6 +2,8 @@ Welcome to the xc-assetcat-gen wiki!
 
 [![Xcode Asset Catalog Generator - Usage Tutorial](https://img.youtube.com/vi/r7ceDi5FQ7c/0.jpg)](https://www.youtube.com/watch?v=r7ceDi5FQ7c)
 
+I recommend watching the [Usage Tutorial Video](https://www.youtube.com/watch?v=r7ceDi5FQ7c) to learn about how to use the tool.
+
 ## Config
 
 In the tool's installation folder, create a `config.js` file with this content:
