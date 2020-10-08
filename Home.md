@@ -4,12 +4,16 @@
 
 I recommend watching the [Usage Tutorial Video](https://www.youtube.com/watch?v=r7ceDi5FQ7c) to learn about how to use the tool.
 
+## ToC
+
 - [Config](#config)
 - [Asset Types](#asset-types)
     - [ImageSet](#imageset)
     - [Image Sequence](#image-sequence)
     - [Sprite Atlas](#sprite-atlas)
 - [Generate](#generate)
+- [Tutorial](https://www.youtube.com/watch?v=r7ceDi5FQ7c)
+- [Framework](Framework)
 
 ## Config
 
