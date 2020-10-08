@@ -12,33 +12,27 @@ I recommend watching the [Usage Tutorial Video](https://www.youtube.com/watch?v=
     - [Image Sequence](#image-sequence)
     - [Sprite Atlas](#sprite-atlas)
 - [Generate](#generate)
+
+#### Extras
+
 - [Tutorial](https://www.youtube.com/watch?v=r7ceDi5FQ7c)
-- [Framework](Framework)
+- [Framework](Framework) (Notes on using the framework directly).
 
 ## Config
 
-In the tool's installation folder, create a `config.js` file with this content:
+In the tool's installation folder, edit these attributes in `config.js`.:
 
 ```js
-const { Enums } = require("xc-assetcat-gen");
+// Root paths for input and output of assets
+source_images_root: "/Path/To/Game/Source/Art",
+asset_catalog_root: "/Path/To/Game/Asset/Catalog/Assets.xcassets",
 
-// Enums
-const Idiom = Enums.Idiom;
-const Scale = Enums.Scale;
-const Type = Enums.Type;
+// Author of asset catalog.
+author: "com.bitbebop",
 
-module.exports = {
-  // Root paths for input and output of assets
-  source_images_root: "/Path/To/Game/Source/Art",
-  asset_catalog_root: "/Path/To/Game/Asset/Catalog/Assets.xcassets",
-
-  // Author of asset catalog.
-  author: "com.bitbebop",
-
-  assets: [
-    // Array of assets... 
-  ]
-};
+assets: [
+  // Array of assets... 
+]
 ```
 
 Then fill the `assets` array with the generation specification from the source art.
