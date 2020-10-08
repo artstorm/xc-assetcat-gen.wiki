@@ -1,8 +1,15 @@
-Welcome to the xc-assetcat-gen wiki!
+#### Welcome to the Xcode Asset Catalog Generator wiki!
 
 [![Xcode Asset Catalog Generator - Usage Tutorial](https://img.youtube.com/vi/r7ceDi5FQ7c/0.jpg)](https://www.youtube.com/watch?v=r7ceDi5FQ7c)
 
 I recommend watching the [Usage Tutorial Video](https://www.youtube.com/watch?v=r7ceDi5FQ7c) to learn about how to use the tool.
+
+- [Config](#config)
+- [Asset Types](#asset-types)
+    - [ImageSet](#imageset)
+    - [Image Sequence](#image-sequence)
+    - [Sprite Atlas](#sprite-atlas)
+- [Generate](#generate)
 
 ## Config
 
@@ -31,6 +38,8 @@ module.exports = {
 ```
 
 Then fill the `assets` array with the generation specification from the source art.
+
+## Asset Types
 
 ### ImageSet
 
