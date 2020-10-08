@@ -34,8 +34,11 @@ assets: [
   // Array of assets... 
 ]
 ```
+* The absolute path to the root of your source assets.
+* The absolute path to the Xcode asset catalog.
+* The author of the asset catalog. You can use your reversed domain name or app bundle id.
 
-Then fill the `assets` array with the generation specification from the source art.
+Then fill the `assets` array with the generation specification from the source art using the available asset types.
 
 ## Asset Types
 
